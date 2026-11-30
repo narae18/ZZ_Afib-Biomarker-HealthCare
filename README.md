@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/3fe84909-9fcf-49f2-b06c-838205944181
+
+
+
 # ZZ_Afib-Biomarker-HealthCare
 
 유전체데이터를 포함한 사용자의 바이오마커데이터를 기반으로한 심방세동 질환 예측 관리 서비스 "지피지기"
