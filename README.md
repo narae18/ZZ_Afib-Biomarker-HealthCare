@@ -1,13 +1,13 @@
 <div align="center">
 
-# 💚 지피지기
+# 지피지기
 
 ### 다유전자 위험 점수(PRS)와 바이오마커 데이터를 활용한 심방세동 예측·관리 서비스
 
-<img src="https://img.shields.io/badge/Health-Atrial%20Fibrillation-2E7D32?style=for-the-badge" alt="Atrial fibrillation health service" />
-<img src="https://img.shields.io/badge/Backend-Spring%20Boot-43A047?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Chatbot-Flask-66BB6A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask chatbot" />
-<img src="https://img.shields.io/badge/ML-PRS%20%2B%20ONNX-81C784?style=for-the-badge" alt="PRS and ONNX" />
+<img src="https://img.shields.io/badge/Health-Atrial%20Fibrillation-E8751A?style=for-the-badge" alt="Atrial fibrillation health service" />
+<img src="https://img.shields.io/badge/Backend-Spring%20Boot-E66A12?style=for-the-badge" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Chatbot-Flask-D95F02?style=for-the-badge" alt="Flask chatbot" />
+<img src="https://img.shields.io/badge/ML-PRS%20%2B%20ONNX-C65D0E?style=for-the-badge" alt="PRS and ONNX" />
 
 <br />
 
@@ -18,13 +18,13 @@
 
 ---
 
-## 🎬 서비스 작동 화면
+## 서비스 작동 화면
 
 아래 영상에서 사용자가 서비스를 이용하는 화면 흐름을 확인할 수 있습니다.
 
 https://github.com/user-attachments/assets/3fe84909-9fcf-49f2-b06c-838205944181
 
-## 🌿 어떤 서비스인가요?
+## 어떤 서비스인가요?
 
 **지피지기**는 사용자의 유전체 기반 다유전자 위험 점수(PRS)와 건강 정보를 활용해 심방세동 관련 예측 결과를 제공하고, 결과에 맞는 건강 콘텐츠와 챗봇 상담을 연결하는 심혈관 건강 관리 서비스입니다.
 
@@ -32,18 +32,18 @@ https://github.com/user-attachments/assets/3fe84909-9fcf-49f2-b06c-838205944181
 
 > **의료 안내:** 이 프로젝트는 건강 정보 제공과 관리 보조를 위한 서비스입니다. 예측 결과는 의사의 진단이나 치료를 대신하지 않으며, 실제 건강 판단은 의료 전문가와 상담해야 합니다.
 
-## ✨ 사용자에게 제공하는 기능
+## 사용자에게 제공하는 기능
 
 | 기능 | 사용자가 할 수 있는 일 |
 | --- | --- |
-| 🧬 심방세동 예측 | PRS와 건강 입력값을 바탕으로 모델 예측 결과와 확률을 확인합니다. |
-| 📈 결과 기록 | 로그인한 사용자의 예측 결과를 저장하고 날짜별 기록을 조회합니다. |
-| 📚 건강 콘텐츠 추천 | 예측 결과 구간과 흡연 여부를 고려한 건강 매거진을 확인합니다. |
-| 💬 건강 챗봇 | 질문과 의도를 보내 심혈관·유전체 관련 안내를 받습니다. |
-| 👤 계정 관리 | 회원가입, 로그인, 토큰 재발급, 비밀번호 변경과 마이페이지 기능을 이용합니다. |
-| 🏆 랭킹 조회 | 서비스에서 제공하는 사용자 랭킹 정보를 조회합니다. |
+| 심방세동 예측 | PRS와 건강 입력값을 바탕으로 모델 예측 결과와 확률을 확인합니다. |
+| 결과 기록 | 로그인한 사용자의 예측 결과를 저장하고 날짜별 기록을 조회합니다. |
+| 건강 콘텐츠 추천 | 예측 결과 구간과 흡연 여부를 고려한 건강 매거진을 확인합니다. |
+| 건강 챗봇 | 질문과 의도를 보내 심혈관·유전체 관련 안내를 받습니다. |
+| 계정 관리 | 회원가입, 로그인, 토큰 재발급, 비밀번호 변경과 마이페이지 기능을 이용합니다. |
+| 랭킹 조회 | 서비스에서 제공하는 사용자 랭킹 정보를 조회합니다. |
 
-## 🧭 서비스 이용 흐름
+## 서비스 이용 흐름
 
 1. 사용자가 계정을 만들고 로그인합니다.
 2. 예측 화면에서 나이, 성별, 수축기 혈압, 검사 시점의 나이, 흡연 여부, PRS 값을 입력합니다.
@@ -65,7 +65,7 @@ flowchart LR
     B --> U
 ```
 
-## 🧩 프로젝트 구성
+## 프로젝트 구성
 
 이 저장소는 기존에 분리되어 있던 백엔드와 챗봇을 한 저장소에서 볼 수 있도록 합친 모노레포입니다.
 
@@ -76,7 +76,7 @@ flowchart LR
 
 이 모노레포에는 **백엔드와 챗봇 코드가 포함**되어 있습니다. 영상에 보이는 전체 서비스 UI 코드는 이 저장소의 두 하위 프로젝트에 포함되어 있지 않습니다. 예측 모델 API도 백엔드와 별도로 운영됩니다.
 
-## 🛠️ 기술 아키텍처
+## 기술 아키텍처
 
 ### 백엔드 — `ZZ_Back/`
 
@@ -107,7 +107,7 @@ flowchart LR
 
 예측 API 응답은 `label`과 두 클래스의 `probabilities` 배열로 구성됩니다. 백엔드는 이 중 양성 클래스 확률을 결과값으로 저장하고, 현재 구현에서는 `0.5`를 기준으로 label을 계산합니다.
 
-## 🚀 로컬 실행 준비
+## 로컬 실행 준비
 
 ### 필요한 환경
 
@@ -157,7 +157,7 @@ cd ZZ_Back
 .\gradlew.bat bootRun
 ```
 
-## 🔌 주요 API
+## 주요 API
 
 | 경로 | 기능 |
 | --- | --- |
@@ -175,14 +175,14 @@ cd ZZ_Back
 
 보호된 API는 JWT 인증이 필요할 수 있습니다. 요청/응답 DTO와 보안 설정에서 각 엔드포인트의 상세 조건을 확인해 주세요.
 
-## 🔐 설정 및 데이터 주의사항
+## 설정 및 데이터 주의사항
 
 - 비밀번호, JWT 키, DB 접속 정보 같은 비밀값은 환경 변수 또는 로컬 비밀 설정으로 관리하고 Git에 올리지 않습니다.
 - 사용자 입력과 예측 결과는 서비스 운영 환경에서 민감한 건강 정보가 될 수 있습니다. 실제 배포 시 접근 제어, 암호화, 보관 기간, 동의 절차를 별도로 점검해야 합니다.
 - 챗봇은 생성형 모델의 답변을 반환하므로 내용이 부정확하거나 일반적인 안내일 수 있습니다. 의료적 판단이나 응급 대응에 사용하지 마세요.
 - 예측 결과는 모델과 데이터에 기반한 참고 정보이며, 개인의 확정 진단이나 미래 발병을 보장하지 않습니다.
 
-## 🗂️ 저장소 구조
+## 저장소 구조
 
 ```text
 ZZ_Afib-Biomarker-HealthCare/
@@ -198,14 +198,14 @@ ZZ_Afib-Biomarker-HealthCare/
 └─ README.md                  # 프로젝트 소개와 실행 안내
 ```
 
-## 🔗 원본 저장소
+## 원본 저장소
 
 - Backend: [ZippyZiggyDGU/ZZ_Back](https://github.com/ZippyZiggyDGU/ZZ_Back)
 - Chatbot: [ZippyZiggyDGU/ZZ_chatbot](https://github.com/ZippyZiggyDGU/ZZ_chatbot)
 
 이 저장소는 두 프로젝트를 `ZZ_Back/`, `ZZ_chatbot/` 하위 디렉터리에 모은 개인 모노레포입니다. 원본 저장소를 직접 변경하지 않습니다.
 
-## 📄 라이선스
+## 라이선스
 
 현재 이 저장소에는 별도의 오픈소스 라이선스가 지정되어 있지 않습니다.
 
@@ -213,6 +213,6 @@ ZZ_Afib-Biomarker-HealthCare/
 
 ---
 
-**Know yourself, care for your heart.** 💚
+**Know yourself, care for your heart.**
 
 </div>
